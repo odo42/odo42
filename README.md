@@ -16,7 +16,7 @@
 - 🎓 Currently pursuing a Bachelor's in Systems & Network Administration in France.
 - 🛡️ Completed Cisco CyberOps Associate training with a focus on network defense, SIEM monitoring, and incident analysis.
 - 🔧 Former Technical Support Specialist for smart home & wearable ecosystems—bringing real-world root-cause troubleshooting and user-focused diagnostics to infrastructure engineering.
-- 🌍 Relocated to France 2 years ago and self-taught French to a B2 level within one year.
+- 🌍 Relocated to France 2 years ago and self-taught French from A1 to a B2 level within one year.
 - 🎯 **Goal:** Building secure, resilient network and server infrastructures (on-prem & hybrid) and seeking opportunities in **Systems & Network Administration / Infrastructure**.
 
 ---
@@ -35,16 +35,10 @@
 ---
 
 ### 📈 Currently Working On
-- 🔭 Building out a multi-VLAN homelab integrating **Active Directory + RADIUS + pfSense + SIEM** logging.
-- 📚 Deepening skills in **Linux server hardening**, **Windows Server administration**, and **network automation**.
-- 🤝 Open to **Alternance / Internship / Junior SysAdmin & Network opportunities** in France.
+- 📚 Deepening skills in **infrastructure conception**, **Windows Server administration**, and **network automation**.
+- 🤝 Open to **Alternance / Internship / Junior SysAdmin & Network opportunities** in Lille.
 
 ---
-
-### 📊 GitHub Activity
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=odo42&show_icons=true&theme=rose_pine" alt="GitHub Stats" />
-</p>
 
 ### ✍️ Dev Quote of the day
 <p align="center">
